@@ -1,6 +1,8 @@
 # Jewelrift-Demo-Web
 ALL CREDIT TO SweetenedSnake  (https://www.youtube.com/@SweetenedSnake)
 
+MYM'S NOTE: I DID use ai to port this because I did not know how to port and I want to learn. also github is strict on file size so its compresed
+
 JEWELRIFT is an action-packed boss-rush game where you follow the titular clockhead entity as she brawls her way through a futuristic world full of mechanical beings and sorcerers looking to harness her power.
 
 🕑This CLOCKHEAD is TICKING ME OFF!!!@#$⭐
