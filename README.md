@@ -1,2 +1,19 @@
 # Jewelrift-Demo-Web
+ALL CREDIT TO SweetenedSnake  (https://www.youtube.com/@SweetenedSnake)
+
+JEWELRIFT is an action-packed boss-rush game where you follow the titular clockhead entity as she brawls her way through a futuristic world full of mechanical beings and sorcerers looking to harness her power.
+
 🕑This CLOCKHEAD is TICKING ME OFF!!!@#$⭐
+
+Meet our mysterious and adorable protagonist, JEWELRIFT! …Although everyone calls her “clockhead.” -.-
+
+She will be diving straight into many challenging opponents, along with recruiting some to fight alongside her!
+
+Those are some unique-looking characters! 
+JEWELRIFT is a colorful futuristic setting, full of mechanical beings and sorcerers. Ranging from an ice-cream-obsessed child who likes smacktalking to a Rockstar wielding musical powers!
+
+All rendered with a bright cartoonish art style and snappy low-framerate animation.
+
+Holdup, you said RECRUIT!?
+
+Recruiting allies (and some enemies you’ve brutally humiliated) will affect your strategy against each boss! With a vibrant array of characters comes a wide variety of powers. Spin like a hurricane to smack your foes? Go ahead! Oscillating protective black holes!? Sure!!!
