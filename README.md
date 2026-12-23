@@ -1,4 +1,4 @@
-# Jewelrift-Demo-Web
+# Jewelrift-Demo-Web (port made 12/21/2026)
 ALL CREDIT TO SweetenedSnake  (the devs yt https://www.youtube.com/@SweetenedSnake ) (Steam page: https://store.steampowered.com/app/4568600/Jewelrift/ )
 
 MYM'S NOTE: I DID use ai to port this because I did not know how to port and I want to learn. also github is strict on file size so its compresed, meaning the game looks... less than favorable. i do have a higher quality port and I will try to get it on web when I can. MY PORTS ARE FREE NOT PAYED, I DONT WANT YOUR MONEY. 
