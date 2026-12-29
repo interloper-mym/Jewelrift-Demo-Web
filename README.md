@@ -1,7 +1,7 @@
 # Jewelrift-Demo-Web (port made 12/21/2026)
 ALL CREDIT TO SweetenedSnake  (the devs yt https://www.youtube.com/@SweetenedSnake ) (Steam page: https://store.steampowered.com/app/4568600/Jewelrift/ )
 
-MYM'S NOTE: I DID use ai to port this because I did not know how to port and I want to learn. also github is strict on file size so its compresed, meaning the game looks... less than favorable. i do have a higher quality port and I will try to get it on web when I can. MY PORTS ARE FREE NOT PAYED, I DONT WANT YOUR MONEY. 
+MYM'S NOTE: I DID use ai to port this because I did not know how to port and I want to learn. also github is strict on file size so its compresed, meaning the game looks... less than favorable. The higher quality version is in `fullquality.html`. MY PORTS ARE FREE NOT PAYED, I DONT WANT YOUR MONEY. 
 
 JEWELRIFT is an action-packed boss-rush game where you follow the titular clockhead entity as she brawls her way through a futuristic world full of mechanical beings and sorcerers looking to harness her power.
 
@@ -22,6 +22,6 @@ Recruiting allies (and some enemies you’ve brutally humiliated) will affect yo
 
 
 ## How to play
-Download `overclock.html`, open it in desktop Chrome, Edge or Firefox, and click **Click to play**.
+Download `overclock.html` (small, lower quality) or `fullquality.html` (about 105 MB, full quality), open it in desktop Chrome, Edge or Firefox, and click **Click to play**.
 
 Port by mym (phaazegames). Discord: https://discord.gg/gnndNWXZtC
