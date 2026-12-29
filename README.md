@@ -19,3 +19,9 @@ All rendered with a bright cartoonish art style and snappy low-framerate animati
 Holdup, you said RECRUIT!?
 
 Recruiting allies (and some enemies you’ve brutally humiliated) will affect your strategy against each boss! With a vibrant array of characters comes a wide variety of powers. Spin like a hurricane to smack your foes? Go ahead! Oscillating protective black holes!? Sure!!!
+
+
+## How to play
+Download `overclock.html`, open it in desktop Chrome, Edge or Firefox, and click **Click to play**.
+
+Port by mym (phaazegames). Discord: https://discord.gg/gnndNWXZtC
